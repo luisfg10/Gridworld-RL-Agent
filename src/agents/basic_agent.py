@@ -1,4 +1,5 @@
 import random
+from pathlib import Path
 
 from config import AppConfig
 from src.agents.schemas import (
@@ -64,9 +65,8 @@ class BasicAgent:
         training_cache_dir: str
             Ubicación dentro del proyecto para guardar / cargar resultados de
             entrenamientos presentes / futuros.
-            Asume que el directorio escogido tiene dos subcarpetas:
-            - qtables/: Para guardar los resultados de cada corrida.
-            - results/: Para guardar el rendimiento de cada corrida.
+            Asume que el directorio escogido se divide en subcarpetas basadas en cada
+            corrida. e.g., run_01/, run_02/, etc.
 
         Attributes
         ----------
@@ -271,6 +271,89 @@ class BasicAgent:
             f"Value for direction not recognized: {direction}."
         )
 
+    def _solve_run_exports(
+            self,
+            episodes: int,
+            episode_rewards: list[int],
+            goal_achievements: list[bool],
+            env_board_size: tuple[int, int],
+            env_start_pos: tuple[int, int],
+            env_end_pos: tuple[int, int],
+            env_n_obstacles: int ,
+            env_obstacle_movement: str
+    ) -> None:
+        """
+        Genera los archivos de resultados para una corrida del agente.
+
+        Parameters
+        ----------
+        env_*
+            Atributos del ambiente.
+        episodes: int
+            El número de episodios por el cual corrió el agente.
+        episode_rewards: list[int]
+            Lista con las recompensas totales de cada episodio, sin aplicar
+            descuentos.
+        goal_achievements: list[bool]
+            Si se logró o no la meta última del agente, por episodio.
+
+        Notes
+        -----
+        Crea una carpeta llamada run_x/ dentro del directorio para guardar
+        los resultados de las ejecuciones, donde x es un número entero positivo.
+        Crea dos archivos:
+        - qtable.json: Los resultados de la política óptima.
+        - results.json: Contiene los hiperparámetros usados para el agente, así
+        como las condiciones de ejecución, incluidos los episodios, y los reusltados
+        de la ejecución, contando las recompensas del agente por episodio y si
+        consiguió o no la meta última, por episodio.
+        """
+        # Verificar si existe el directorio con los resultados
+        # Si no existe, crear
+        cache_dir = Path(self.training_cache_dir)
+        cache_dir.mkdir(parents=True, exist_ok=True)
+
+        # Crear un nuevo directorio para la corrida actual siguiendo el formato
+        # run_x. No sobreescribe directorios ya existentes
+        run_number = 1
+        while True:
+            run_dir = cache_dir / f"run_{run_number:02d}"
+            try:
+                run_dir.mkdir()
+                break
+            except FileExistsError:
+                run_number += 1
+
+        exported_qtable = self._normalize_qtable(
+            self.qtable,
+            direction="export"
+        )
+        export_json(exported_qtable, str(run_dir / "qtable.json"))
+
+        results = {
+            "agent": {
+                "epsilon": self.epsilon,
+                "gamma": self.gamma,
+                "alpha": self.alpha,
+                "use_epsilon_decay": self.use_epsilon_decay,
+                "epsilon_decay_n": self.epsilon_decay_n,
+                "epsilon_decay_factor": self.epsilon_decay_factor,
+            },
+            "environment": {
+                "board_size": env_board_size,
+                "start_pos": env_start_pos,
+                "end_pos": env_end_pos,
+                "n_obstacles": env_n_obstacles,
+                "obstacle_movement": env_obstacle_movement,
+            },
+            "run": {
+                "episodes": episodes,
+                "episode_rewards": episode_rewards,
+                "goal_achievements": goal_achievements
+            }
+        }
+        export_json(results, str(run_dir / "results.json"))
+
     def run(
             self,
             *,
@@ -314,9 +397,11 @@ class BasicAgent:
             self.qtable = cache
 
         # Ejecutar entrenamiento
+        total_rewards = []
+        goal_achievements = []
         for episode in range(episodes):
             env.reset_env()
-            state = self.env.get_agent_state()
+            state = env.get_agent_state()
 
             possible_actions = env.get_possible_agent_actions()
             action = self.select_action(
@@ -324,22 +409,33 @@ class BasicAgent:
                 posible_actions=possible_actions
             )
             # Ejecución del agente hasta llegar a un nodo terminal
-            while possible_actions is not None:
+            episode_rewards = 0
+            while True:
                 # Obtener reward, next state, next action
                 next_state, reward = env.register_agent_action(action)
                 possible_actions = env.get_possible_agent_actions()
-                next_action = self.select_action(next_state)
+                next_action = self.select_action(
+                    next_state,
+                    posible_actions=possible_actions
+                )
 
-                # Actualizar qtable
+                # Actualizaciones para el siguiente ciclo
                 self.update_values(
                     state=state,
                     action=action,
                     next_state=next_state,
+                    next_state_possible_actions=possible_actions,
                     reward=reward
                 )
-
-                # Actualizar para el siguiente ciclo
                 state, action = next_state, next_action
+                episode_rewards += reward
+
+                # Si se llegó a un nodo terminal
+                if possible_actions is None:
+                    break
+
+            total_rewards.append(episode_rewards)
+            goal_achievements.append(env.goal_achieved())
 
             # Aplicar epsilon decay cada n episodios
             if (
@@ -348,6 +444,16 @@ class BasicAgent:
             ):
                 self.epsilon *= self.epsilon_decay_factor
 
-        # Guardar los resultados de la ejecución
+        if save_run:
+            self._solve_run_exports(
+                episodes=episodes,
+                episode_rewards=total_rewards,
+                goal_achievements=goal_achievements,
+                env_board_size=env.board_size,
+                env_start_pos=env.start_pos,
+                env_end_pos=env.end_pos,
+                env_n_obstacles=env.n_obstacles,
+                env_obstacle_movement=env.obstacle_movement
+            )
 
         return self.qtable

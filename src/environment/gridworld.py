@@ -224,6 +224,10 @@ class Gridworld:
             return ["move forward", "spin left", "spin right"]
         return None
 
+    def goal_achieved(self) -> bool:
+        """Devuelve si el agente llegó a su meta o no."""
+        return self.agent_pos == self.end_pos
+
     def _check_cell_type(self, cell: tuple[int, int]) -> str:
         """Devuelve el tipo de celda dada una posición en el tablero."""
         if cell == self.end_pos:  # Celda objetivo
