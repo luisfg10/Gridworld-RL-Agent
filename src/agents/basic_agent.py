@@ -1,13 +1,19 @@
 import random
 
+from config import AppConfig
+from src.agents.schemas import (
+    BasicAgentQTableCache,
+    BasicAgentQTableInternal,
+)
 from src.environment.gridworld import Gridworld
+from src.utils.cache_utils import export_json, load_json
 
 class BasicAgent:
     """
     Clase para la versión inicial del agente: usa Q-learning
     para su aprendizaje en el entorno de Gridworld, y para su
-    estado sólamente tiene información sobre su
-    posición en el tablero (x, y) y su orientación 'o' (N, E, S, W).
+    estado sólamente tiene información sobre su posición en el
+    tablero (x, y) y su orientación 'o' (N, E, S, W).
     """
 
     def __init__(
@@ -18,7 +24,8 @@ class BasicAgent:
             alpha: float = 0.2,
             use_epsilon_decay: bool = True,
             epsilon_decay_n: int = 100,
-            epsilon_decay_factor: float = 0.1
+            epsilon_decay_factor: float = 0.1,
+            training_cache_dir: str = AppConfig.AGENT_TRAINING_CACHE
     ) -> None:
         """
         Inicia la instancia de la clase BasicAgent.
@@ -54,6 +61,12 @@ class BasicAgent:
         epsilon_decay_factor: float
             Si use_epsilon_decay=True, el factor por el cual se multiplica epsilon para
             reducirlo. Debe estar entre 0 y 1, no incluyente.
+        training_cache_dir: str
+            Ubicación dentro del proyecto para guardar / cargar resultados de
+            entrenamientos presentes / futuros.
+            Asume que el directorio escogido tiene dos subcarpetas:
+            - qtables/: Para guardar los resultados de cada corrida.
+            - results/: Para guardar el rendimiento de cada corrida.
 
         Attributes
         ----------
@@ -115,9 +128,11 @@ class BasicAgent:
             if use_epsilon_decay is True
             else None
         )
+        self.training_cache_dir = training_cache_dir
 
         # Guardar la q-table, inicialmente de forma vacía
         self.qtable: dict[tuple[tuple[int, int, str], str], int] = {}
+
 
     def get_state_action_value(
             self,
@@ -214,11 +229,55 @@ class BasicAgent:
 
         self.qtable[(state, action)] = old_learning + new_learning
 
+    @staticmethod
+    def _normalize_qtable(
+            qtable: dict | list,
+            direction: str
+    ) -> dict | list:
+        """
+        Convierte el qtable entre el formato interno y uno compatible con JSON.
+
+        Parameters
+        ----------
+        qtable: dict | list
+            El qtable interno al exportar, o una lista de entradas JSON al importar.
+        action: Literal["import", "export"]
+            "import" convierte registros JSON en un diccionario.
+            "export" convierte el diccionario interno en registros JSON.
+        """
+        if direction == "export":
+            # Validar antes de exportar que el objeto tenga formato válido
+            internal_qtable = BasicAgentQTableInternal.model_validate(qtable).root
+            exported_qtable = [
+                {"state": state, "action": action, "value": value}
+                for (state, action), value in internal_qtable.items()
+            ]
+            return exported_qtable
+
+        if direction == "import":
+            # Validar antes de importar que el objeto tenga formato válido
+            entries = BasicAgentQTableCache.model_validate(qtable).root
+            imported_qtable = {}
+            for entry in entries:
+                key = (entry["state"], entry["action"])
+                if key in imported_qtable:
+                    raise ValueError(
+                        f"Duplicate qtable entry for state/action: {key}."
+                    )
+                imported_qtable[key] = entry.value
+            return imported_qtable
+
+        raise ValueError(
+            f"Value for direction not recognized: {direction}."
+        )
+
     def run(
             self,
             *,
             env: Gridworld,
-            episodes:int = 1000
+            episodes:int = 1000,
+            save_run: bool = True,
+            load_saved_run: bool | str = False
     ) -> dict[tuple[tuple[int, int, str], str], int]:
         """
         Ejecuta el algoritmo de Q-learning en un ambiente dado y por
@@ -233,12 +292,28 @@ class BasicAgent:
             agente.
         episodes: int
             El número de episodios a ejecutar.
+        save_run: bool
+            Si se escoge como True, los resultados del entrenamiento
+            se guardarán en un archivo JSON dentro del directorio escogido
+            en la inicialización de la clase.
+        load_saved_run: bool | str
+            En caso de ser False, el atributo de la qtable comienza desde ceros.
+            También se puede proveer una ruta con el nombre de un archivo a cargar.
 
         Returns
         -------
         dict[tuple[tuple[int, int, str], str], int]
             self.qtable
         """
+        # Cargar resultados previos
+        if isinstance(load_saved_run, str) and len(load_saved_run) > 0:
+            cache = self._normalize_export_qtable(
+                qtable=load_json(load_saved_run),
+                direction="import"
+            )
+            self.qtable = cache
+
+        # Ejecutar entrenamiento
         for episode in range(episodes):
             env.reset_env()
             state = self.env.get_agent_state()
@@ -266,11 +341,13 @@ class BasicAgent:
                 # Actualizar para el siguiente ciclo
                 state, action = next_state, next_action
 
-            # Aplicar epsilon decay
+            # Aplicar epsilon decay cada n episodios
             if (
                 self.use_epsilon_decay
                 and (episode + 1) % self.self.epsilon_decay_n == 0
             ):
                 self.epsilon *= self.epsilon_decay_factor
+
+        # Guardar los resultados de la ejecución
 
         return self.qtable
