@@ -324,9 +324,13 @@ class Gridworld:
 
         return new_state, reward
 
-    def reset_agent(self) -> None:
+    def reset_env(self) -> None:
         """Reinicia la posición del agente y de los obstáculos."""
         self.agent_pos = self.start_pos
         self.agent_orientation = random.choice(self.__class__.ORIENTATIONS)
         self.obstacles = None
         self._place_obstacles()
+
+    def get_agent_state(self) -> tuple[int, int, str]:
+        """Devuelve el estado actual del agente (x, y, o)."""
+        return self.agent_pos[0], self.agent_pos[1], self.agent_orientation
