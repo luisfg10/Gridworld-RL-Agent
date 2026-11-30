@@ -62,7 +62,7 @@ def save_training_plots(
         episodes, success_rate, color="tab:orange", label="Tasa acumulada de éxitos"
     )
     rate_axis.set_ylabel("% Éxitos")
-    figure.suptitle("Recompensas de episodio")
+    figure.suptitle("Recompensas totales y tasa de éxito por episodio")
     figure.legend(
         [reward_line, success_line],
         [reward_line.get_label(), success_line.get_label()],
@@ -91,7 +91,7 @@ def save_training_plots(
         label="Tasa acumulada de choque con obstáculos"
     )
     rate_axis.set_ylabel("% de choques")
-    figure.suptitle("Episode steps")
+    figure.suptitle("Pasos totales y tasa de choques por episodio")
     figure.legend(
         [steps_line, obstacle_line],
         [steps_line.get_label(), obstacle_line.get_label()],
