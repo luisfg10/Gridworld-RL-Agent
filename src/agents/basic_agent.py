@@ -10,6 +10,7 @@ from src.agents.schemas import (
 )
 from src.environment.gridworld import Gridworld
 from src.utils.cache_utils import export_json, load_json
+from src.utils.plotting_utils import save_training_plots
 
 class BasicAgent:
     """
@@ -108,7 +109,7 @@ class BasicAgent:
             ):
                 raise ValueError(
                     "Invalid value for 'epsilon_decay_n'. "
-                    "Expected a positive integer."
+                    "Expected a non-negative integer."
                 )
             if (
                 not isinstance(epsilon_decay_factor, float)
@@ -132,7 +133,7 @@ class BasicAgent:
             else None
         )
         self.epsilon_decay_factor = (
-            self.epsilon_decay_factor
+            epsilon_decay_factor
             if use_epsilon_decay is True
             else None
         )
@@ -310,9 +311,8 @@ class BasicAgent:
         -----
         Crea una carpeta llamada run_x/ dentro del directorio para guardar
         los resultados de las ejecuciones, donde x es un número entero positivo.
-        Crea dos archivos:
-        - qtable.json: Los resultados de la política óptima.
-        - results.json: Contiene los hiperparámetros usados para el agente, así
+        Crea qtable.json, results.json y dos gráficos en plots/.
+        results.json contiene los hiperparámetros usados para el agente, así
         como las condiciones de ejecución, incluidos los episodios, y los reusltados
         de la ejecución, contando las recompensas del agente por episodio y si
         consiguió o no la meta última, por episodio.
@@ -363,6 +363,12 @@ class BasicAgent:
             }
         }
         export_json(results, str(run_dir / "results.json"))
+        save_training_plots(
+            episode_rewards=episode_rewards,
+            episode_steps=episode_steps,
+            goal_achievements=goal_achievements,
+            output_dir=run_dir / "plots"
+        )
 
         logger.success(
             f"Agent run saved successfully to {run_dir}."
@@ -463,9 +469,9 @@ class BasicAgent:
             # Aplicar epsilon decay cada n episodios
             if (
                 self.use_epsilon_decay
-                and (episode + 1) % self.self.epsilon_decay_n == 0
+                and (episode + 1) % self.epsilon_decay_n == 0
             ):
-                self.epsilon *= self.epsilon_decay_factor
+                self.epsilon *= (1 - self.epsilon_decay_factor)
 
         if save_run:
             self._solve_run_exports(
