@@ -286,6 +286,7 @@ class BasicAgent:
             episode_rewards: list[int],
             episode_steps: list[int],
             goal_achievements: list[bool],
+            states_heatmap: dict[tuple[int, int, str], int],
             env_board_size: tuple[int, int],
             env_start_pos: tuple[int, int],
             env_end_pos: tuple[int, int],
@@ -311,7 +312,7 @@ class BasicAgent:
         -----
         Crea una carpeta llamada run_x/ dentro del directorio para guardar
         los resultados de las ejecuciones, donde x es un número entero positivo.
-        Crea qtable.json, results.json y dos gráficos en plots/.
+        Crea qtable.json, results.json y gráficos en plots/.
         results.json contiene los hiperparámetros usados para el agente, así
         como las condiciones de ejecución, incluidos los episodios, y los reusltados
         de la ejecución, contando las recompensas del agente por episodio y si
@@ -367,6 +368,8 @@ class BasicAgent:
             episode_rewards=episode_rewards,
             episode_steps=episode_steps,
             goal_achievements=goal_achievements,
+            states_heatmap=states_heatmap,
+            board_size=env_board_size,
             output_dir=run_dir / "plots"
         )
 
@@ -425,9 +428,11 @@ class BasicAgent:
         total_rewards = []
         total_steps = []
         goal_achievements = []
+        states_heatmap = {}
         for episode in range(episodes):
             env.reset_env()
             state = env.get_agent_state()
+            states_heatmap[state] = states_heatmap.get(state, 0) + 1
 
             possible_actions = env.get_possible_agent_actions()
             action = self.select_action(
@@ -454,6 +459,7 @@ class BasicAgent:
                     next_state_possible_actions=possible_actions,
                     reward=reward
                 )
+                states_heatmap[next_state] = states_heatmap.get(next_state, 0) + 1
                 state, action = next_state, next_action
                 episode_rewards += reward
                 episode_steps += 1
@@ -479,6 +485,7 @@ class BasicAgent:
                 episode_rewards=total_rewards,
                 goal_achievements=goal_achievements,
                 episode_steps=total_steps,
+                states_heatmap=states_heatmap,
                 env_board_size=env.board_size,
                 env_start_pos=env.start_pos,
                 env_end_pos=env.end_pos,
