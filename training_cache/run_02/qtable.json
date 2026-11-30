@@ -1,0 +1,6806 @@
+[
+    {
+        "state": [
+            0,
+            0,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -10.646338529491095
+    },
+    {
+        "state": [
+            0,
+            0,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -11.086633290710306
+    },
+    {
+        "state": [
+            0,
+            0,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -17.579673311207962
+    },
+    {
+        "state": [
+            1,
+            0,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -13.382678105260691
+    },
+    {
+        "state": [
+            1,
+            0,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -11.783148884973906
+    },
+    {
+        "state": [
+            1,
+            0,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -12.336040307326526
+    },
+    {
+        "state": [
+            1,
+            0,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -12.4132651506375
+    },
+    {
+        "state": [
+            1,
+            0,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -11.08137981624282
+    },
+    {
+        "state": [
+            1,
+            0,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -11.998348893178497
+    },
+    {
+        "state": [
+            1,
+            0,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -12.411148189465003
+    },
+    {
+        "state": [
+            1,
+            0,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -37.253762656461966
+    },
+    {
+        "state": [
+            2,
+            0,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -9.636662846752504
+    },
+    {
+        "state": [
+            2,
+            0,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -8.380067527897035
+    },
+    {
+        "state": [
+            2,
+            1,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -6.880013238649569
+    },
+    {
+        "state": [
+            2,
+            2,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -5.757289580065227
+    },
+    {
+        "state": [
+            2,
+            2,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -4.12979340671123
+    },
+    {
+        "state": [
+            3,
+            2,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -9.748974480018529
+    },
+    {
+        "state": [
+            4,
+            2,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -3.101189652228801
+    },
+    {
+        "state": [
+            5,
+            2,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -2.355274704427366
+    },
+    {
+        "state": [
+            0,
+            0,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -11.297539217768762
+    },
+    {
+        "state": [
+            0,
+            0,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -11.238409316069559
+    },
+    {
+        "state": [
+            0,
+            0,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -11.207305202068795
+    },
+    {
+        "state": [
+            0,
+            1,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -6.623648113655985
+    },
+    {
+        "state": [
+            0,
+            1,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -5.678588217415344
+    },
+    {
+        "state": [
+            0,
+            1,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -33.57207079231031
+    },
+    {
+        "state": [
+            0,
+            2,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -6.076454083416478
+    },
+    {
+        "state": [
+            0,
+            2,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -7.599642657143004
+    },
+    {
+        "state": [
+            0,
+            2,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -6.720329313960494
+    },
+    {
+        "state": [
+            0,
+            2,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -38.9077538041356
+    },
+    {
+        "state": [
+            1,
+            2,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -9.970167733950744
+    },
+    {
+        "state": [
+            1,
+            2,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -10.434146903954348
+    },
+    {
+        "state": [
+            1,
+            2,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -10.024790101894482
+    },
+    {
+        "state": [
+            1,
+            2,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -9.906946582899883
+    },
+    {
+        "state": [
+            1,
+            2,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -9.226935273071813
+    },
+    {
+        "state": [
+            1,
+            2,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -9.921349423922631
+    },
+    {
+        "state": [
+            1,
+            2,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -9.149231118199953
+    },
+    {
+        "state": [
+            1,
+            2,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -9.946816445246215
+    },
+    {
+        "state": [
+            1,
+            2,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -7.137825859198124
+    },
+    {
+        "state": [
+            0,
+            2,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -5.19280586963966
+    },
+    {
+        "state": [
+            0,
+            2,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -3.8577080417507554
+    },
+    {
+        "state": [
+            0,
+            3,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -5.055405878282611
+    },
+    {
+        "state": [
+            0,
+            3,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -5.71524285289047
+    },
+    {
+        "state": [
+            1,
+            3,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -7.446755393195984
+    },
+    {
+        "state": [
+            1,
+            3,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -13.209726588322427
+    },
+    {
+        "state": [
+            0,
+            2,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -5.602782964011943
+    },
+    {
+        "state": [
+            0,
+            2,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -7.595852077994281
+    },
+    {
+        "state": [
+            1,
+            2,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -20.10270431394529
+    },
+    {
+        "state": [
+            1,
+            1,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -10.345300419670322
+    },
+    {
+        "state": [
+            1,
+            1,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -11.548807285819656
+    },
+    {
+        "state": [
+            1,
+            1,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -21.50464318824613
+    },
+    {
+        "state": [
+            1,
+            2,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -9.544651933973341
+    },
+    {
+        "state": [
+            1,
+            3,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -5.950914139262659
+    },
+    {
+        "state": [
+            1,
+            3,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -3.289542310452947
+    },
+    {
+        "state": [
+            2,
+            3,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -29.282784311582855
+    },
+    {
+        "state": [
+            3,
+            3,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -1.7453750546074716
+    },
+    {
+        "state": [
+            4,
+            3,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -0.21179126548967891
+    },
+    {
+        "state": [
+            4,
+            3,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 0.37953955435758113
+    },
+    {
+        "state": [
+            4,
+            4,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 0.40619974128637426
+    },
+    {
+        "state": [
+            4,
+            4,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 9.882839539403324
+    },
+    {
+        "state": [
+            5,
+            4,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 17.785097925888557
+    },
+    {
+        "state": [
+            5,
+            4,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 8.537259223370574
+    },
+    {
+        "state": [
+            5,
+            4,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 18.252055713940816
+    },
+    {
+        "state": [
+            5,
+            4,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 29.921742119746977
+    },
+    {
+        "state": [
+            5,
+            5,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 45.955777549791875
+    },
+    {
+        "state": [
+            5,
+            6,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 28.086845532102586
+    },
+    {
+        "state": [
+            5,
+            6,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 36.79407105925711
+    },
+    {
+        "state": [
+            5,
+            6,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 32.6916605604157
+    },
+    {
+        "state": [
+            5,
+            7,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 88.38913384113332
+    },
+    {
+        "state": [
+            5,
+            7,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 67.08580157389221
+    },
+    {
+        "state": [
+            5,
+            7,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 68.23366533698714
+    },
+    {
+        "state": [
+            5,
+            7,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 96.00093228402433
+    },
+    {
+        "state": [
+            6,
+            7,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 85.38796821972817
+    },
+    {
+        "state": [
+            6,
+            7,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 25.783612489855642
+    },
+    {
+        "state": [
+            6,
+            7,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 4.10855
+    },
+    {
+        "state": [
+            6,
+            7,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 81.46477817159592
+    },
+    {
+        "state": [
+            6,
+            7,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 94.46254035945455
+    },
+    {
+        "state": [
+            6,
+            7,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 63.03308970970566
+    },
+    {
+        "state": [
+            6,
+            7,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 15.630368693867963
+    },
+    {
+        "state": [
+            6,
+            7,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 41.09798741251335
+    },
+    {
+        "state": [
+            6,
+            7,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 99.35568808079343
+    },
+    {
+        "state": [
+            0,
+            0,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -10.607231987326982
+    },
+    {
+        "state": [
+            0,
+            1,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -8.179562439992326
+    },
+    {
+        "state": [
+            0,
+            1,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -10.313312611219663
+    },
+    {
+        "state": [
+            0,
+            1,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -7.887211243859447
+    },
+    {
+        "state": [
+            0,
+            1,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -10.616721404978698
+    },
+    {
+        "state": [
+            1,
+            1,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -8.885576975426703
+    },
+    {
+        "state": [
+            2,
+            1,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -8.717955226352746
+    },
+    {
+        "state": [
+            2,
+            1,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -8.560884524582844
+    },
+    {
+        "state": [
+            2,
+            1,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -7.705044853250891
+    },
+    {
+        "state": [
+            2,
+            1,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -8.38613414854151
+    },
+    {
+        "state": [
+            2,
+            1,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -47.478969041394706
+    },
+    {
+        "state": [
+            2,
+            0,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -8.923389409453918
+    },
+    {
+        "state": [
+            2,
+            0,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -12.417254800315947
+    },
+    {
+        "state": [
+            2,
+            0,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -10.643819743693445
+    },
+    {
+        "state": [
+            2,
+            0,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -10.24592988975553
+    },
+    {
+        "state": [
+            2,
+            0,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -18.721941181961867
+    },
+    {
+        "state": [
+            3,
+            0,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -32.213299746523305
+    },
+    {
+        "state": [
+            4,
+            0,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -6.476738151826025
+    },
+    {
+        "state": [
+            4,
+            0,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -7.110382401426534
+    },
+    {
+        "state": [
+            4,
+            0,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -6.067942739251428
+    },
+    {
+        "state": [
+            4,
+            0,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -5.075453533185279
+    },
+    {
+        "state": [
+            4,
+            0,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -7.097651596071574
+    },
+    {
+        "state": [
+            4,
+            0,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -6.370840888874872
+    },
+    {
+        "state": [
+            4,
+            0,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -7.5475615271331975
+    },
+    {
+        "state": [
+            4,
+            1,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -6.46230348654025
+    },
+    {
+        "state": [
+            4,
+            1,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -7.126065360425729
+    },
+    {
+        "state": [
+            4,
+            1,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -6.879856332164848
+    },
+    {
+        "state": [
+            3,
+            1,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -13.610421775048302
+    },
+    {
+        "state": [
+            2,
+            1,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -8.46485914639749
+    },
+    {
+        "state": [
+            2,
+            1,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -8.973935240961417
+    },
+    {
+        "state": [
+            2,
+            1,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -7.999105150243929
+    },
+    {
+        "state": [
+            2,
+            0,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -11.976446199466208
+    },
+    {
+        "state": [
+            2,
+            1,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -10.677202564752566
+    },
+    {
+        "state": [
+            3,
+            1,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -7.07935275501967
+    },
+    {
+        "state": [
+            3,
+            1,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -7.195817336030064
+    },
+    {
+        "state": [
+            3,
+            0,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -5.284011959465409
+    },
+    {
+        "state": [
+            3,
+            0,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -6.44577634225188
+    },
+    {
+        "state": [
+            3,
+            0,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -8.875874852234894
+    },
+    {
+        "state": [
+            3,
+            0,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -43.94549482006509
+    },
+    {
+        "state": [
+            2,
+            0,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -10.598513763003092
+    },
+    {
+        "state": [
+            1,
+            0,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -13.613310161966336
+    },
+    {
+        "state": [
+            1,
+            0,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -14.755987890517012
+    },
+    {
+        "state": [
+            1,
+            1,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -11.419408760026837
+    },
+    {
+        "state": [
+            1,
+            1,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -11.398231914905422
+    },
+    {
+        "state": [
+            1,
+            1,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -10.534801157037819
+    },
+    {
+        "state": [
+            1,
+            1,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -10.7201077487846
+    },
+    {
+        "state": [
+            1,
+            1,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -14.984524259563717
+    },
+    {
+        "state": [
+            1,
+            0,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -10.674134861843456
+    },
+    {
+        "state": [
+            0,
+            0,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -11.350173319428745
+    },
+    {
+        "state": [
+            0,
+            0,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -10.636534680958032
+    },
+    {
+        "state": [
+            0,
+            0,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -11.133755603495628
+    },
+    {
+        "state": [
+            0,
+            0,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -10.600646154169706
+    },
+    {
+        "state": [
+            2,
+            0,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -9.831440794791524
+    },
+    {
+        "state": [
+            1,
+            3,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -4.277242624478216
+    },
+    {
+        "state": [
+            1,
+            3,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -2.012086352525667
+    },
+    {
+        "state": [
+            0,
+            3,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -4.222903253454486
+    },
+    {
+        "state": [
+            0,
+            3,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -3.666481021403544
+    },
+    {
+        "state": [
+            0,
+            3,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -3.9185876862821907
+    },
+    {
+        "state": [
+            0,
+            3,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -5.209954776044889
+    },
+    {
+        "state": [
+            0,
+            3,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -4.091602776667844
+    },
+    {
+        "state": [
+            0,
+            3,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -5.338205774564006
+    },
+    {
+        "state": [
+            1,
+            3,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -6.689379895795223
+    },
+    {
+        "state": [
+            1,
+            3,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -6.021513459485529
+    },
+    {
+        "state": [
+            1,
+            3,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -6.5775066972320495
+    },
+    {
+        "state": [
+            1,
+            3,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -6.268450258665355
+    },
+    {
+        "state": [
+            0,
+            3,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -4.741405666633121
+    },
+    {
+        "state": [
+            0,
+            3,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -1.495562328591431
+    },
+    {
+        "state": [
+            0,
+            4,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 0.3691789918316458
+    },
+    {
+        "state": [
+            0,
+            4,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -4.264377821085158
+    },
+    {
+        "state": [
+            0,
+            4,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -0.7318710786063767
+    },
+    {
+        "state": [
+            0,
+            4,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 0.6542835477037627
+    },
+    {
+        "state": [
+            0,
+            4,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 0.4053359963625732
+    },
+    {
+        "state": [
+            0,
+            5,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 3.5726875502901745
+    },
+    {
+        "state": [
+            0,
+            6,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 4.15392699829831
+    },
+    {
+        "state": [
+            0,
+            6,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 4.943595513947548
+    },
+    {
+        "state": [
+            0,
+            6,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 2.587923804569849
+    },
+    {
+        "state": [
+            0,
+            6,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 3.2290736877346644
+    },
+    {
+        "state": [
+            0,
+            6,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -14.91991773424589
+    },
+    {
+        "state": [
+            0,
+            7,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 9.107301231194079
+    },
+    {
+        "state": [
+            0,
+            7,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 13.151691610976776
+    },
+    {
+        "state": [
+            0,
+            7,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 9.713942306485748
+    },
+    {
+        "state": [
+            0,
+            7,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 9.138122188573668
+    },
+    {
+        "state": [
+            0,
+            7,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 10.458238402776747
+    },
+    {
+        "state": [
+            0,
+            7,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -31.72371486277848
+    },
+    {
+        "state": [
+            0,
+            6,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 4.626774571301672
+    },
+    {
+        "state": [
+            0,
+            6,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 5.871166861854572
+    },
+    {
+        "state": [
+            1,
+            6,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 9.076873172740063
+    },
+    {
+        "state": [
+            1,
+            6,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 2.1650238121224628
+    },
+    {
+        "state": [
+            1,
+            6,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 7.816596890997328
+    },
+    {
+        "state": [
+            1,
+            6,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 12.83272073179208
+    },
+    {
+        "state": [
+            1,
+            6,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 18.128572993082976
+    },
+    {
+        "state": [
+            2,
+            6,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 10.028343804794332
+    },
+    {
+        "state": [
+            2,
+            6,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 10.68009169048062
+    },
+    {
+        "state": [
+            2,
+            6,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 2.5809600794134386
+    },
+    {
+        "state": [
+            1,
+            6,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 6.0961586629128695
+    },
+    {
+        "state": [
+            1,
+            6,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -3.5083602430482586
+    },
+    {
+        "state": [
+            1,
+            5,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -1.693978588487429
+    },
+    {
+        "state": [
+            1,
+            5,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -1.1214801156195342
+    },
+    {
+        "state": [
+            1,
+            5,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -7.4977193826934085
+    },
+    {
+        "state": [
+            0,
+            5,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -4.75738597008571
+    },
+    {
+        "state": [
+            0,
+            5,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -3.14834960693877
+    },
+    {
+        "state": [
+            0,
+            5,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 2.5689684812100424
+    },
+    {
+        "state": [
+            0,
+            5,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -1.3731239476262553
+    },
+    {
+        "state": [
+            0,
+            6,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 2.7490828896102055
+    },
+    {
+        "state": [
+            0,
+            7,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 10.479792037748748
+    },
+    {
+        "state": [
+            0,
+            7,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 9.40958693936197
+    },
+    {
+        "state": [
+            0,
+            7,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 9.393743260830348
+    },
+    {
+        "state": [
+            0,
+            7,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 12.827041000836228
+    },
+    {
+        "state": [
+            0,
+            7,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 17.89439857343104
+    },
+    {
+        "state": [
+            1,
+            7,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 28.0003661563409
+    },
+    {
+        "state": [
+            2,
+            7,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 62.480979184789916
+    },
+    {
+        "state": [
+            3,
+            7,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 20.69700266496009
+    },
+    {
+        "state": [
+            4,
+            7,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 89.75924534128603
+    },
+    {
+        "state": [
+            5,
+            7,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 61.238990768605206
+    },
+    {
+        "state": [
+            5,
+            7,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 35.585566715893734
+    },
+    {
+        "state": [
+            4,
+            7,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 54.561818218649435
+    },
+    {
+        "state": [
+            4,
+            7,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 10.00280287797986
+    },
+    {
+        "state": [
+            4,
+            6,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 9.044227994103576
+    },
+    {
+        "state": [
+            4,
+            6,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 8.061578826493623
+    },
+    {
+        "state": [
+            4,
+            6,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 37.97322413265568
+    },
+    {
+        "state": [
+            0,
+            0,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -10.594037952054201
+    },
+    {
+        "state": [
+            1,
+            0,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -12.22466751958317
+    },
+    {
+        "state": [
+            2,
+            2,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -6.741246930140939
+    },
+    {
+        "state": [
+            2,
+            2,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -6.061129167485673
+    },
+    {
+        "state": [
+            2,
+            2,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -5.922050080808475
+    },
+    {
+        "state": [
+            2,
+            2,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -19.16591175732684
+    },
+    {
+        "state": [
+            2,
+            3,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -3.3712294105901317
+    },
+    {
+        "state": [
+            2,
+            4,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -2.489840289618085
+    },
+    {
+        "state": [
+            2,
+            4,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -1.1001757473609532
+    },
+    {
+        "state": [
+            2,
+            4,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -14.76690036750978
+    },
+    {
+        "state": [
+            2,
+            3,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -4.60158018632634
+    },
+    {
+        "state": [
+            3,
+            3,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 8.97682003481955
+    },
+    {
+        "state": [
+            3,
+            3,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 1.6032311914211421
+    },
+    {
+        "state": [
+            3,
+            3,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 6.8761089623368115
+    },
+    {
+        "state": [
+            3,
+            3,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -5.651011546882019
+    },
+    {
+        "state": [
+            2,
+            3,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -5.033921476673701
+    },
+    {
+        "state": [
+            2,
+            3,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -5.236042202569746
+    },
+    {
+        "state": [
+            2,
+            3,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -15.952400201620698
+    },
+    {
+        "state": [
+            1,
+            3,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -6.913772803229579
+    },
+    {
+        "state": [
+            2,
+            3,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -4.847380585045727
+    },
+    {
+        "state": [
+            1,
+            3,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -7.004733718189593
+    },
+    {
+        "state": [
+            0,
+            6,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 4.134385829114468
+    },
+    {
+        "state": [
+            0,
+            6,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 2.4903306645132828
+    },
+    {
+        "state": [
+            0,
+            6,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 3.284975560674324
+    },
+    {
+        "state": [
+            0,
+            6,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -8.08871203010773
+    },
+    {
+        "state": [
+            0,
+            5,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -1.6474347921689376
+    },
+    {
+        "state": [
+            0,
+            5,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -4.638684592821658
+    },
+    {
+        "state": [
+            0,
+            5,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -9.145459700299988
+    },
+    {
+        "state": [
+            1,
+            5,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -0.7868526388507084
+    },
+    {
+        "state": [
+            1,
+            5,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -36.583532660210324
+    },
+    {
+        "state": [
+            1,
+            4,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -3.8486111987911
+    },
+    {
+        "state": [
+            1,
+            4,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -3.957062597262207
+    },
+    {
+        "state": [
+            2,
+            4,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -20.88512749553938
+    },
+    {
+        "state": [
+            3,
+            4,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -0.08982934143741605
+    },
+    {
+        "state": [
+            4,
+            4,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 0.8896925112191955
+    },
+    {
+        "state": [
+            4,
+            4,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -9.330521570311557
+    },
+    {
+        "state": [
+            4,
+            5,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 1.962485531871406
+    },
+    {
+        "state": [
+            4,
+            5,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 1.8426395537300464
+    },
+    {
+        "state": [
+            4,
+            5,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 3.7013026174919164
+    },
+    {
+        "state": [
+            4,
+            5,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 2.328095175818218
+    },
+    {
+        "state": [
+            4,
+            5,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -31.89568427124392
+    },
+    {
+        "state": [
+            5,
+            5,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 5.169430196164271
+    },
+    {
+        "state": [
+            5,
+            5,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -9.942827028133449
+    },
+    {
+        "state": [
+            5,
+            4,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 8.325309257554501
+    },
+    {
+        "state": [
+            5,
+            4,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 2.5359412249919004
+    },
+    {
+        "state": [
+            5,
+            4,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 0.9914646589163578
+    },
+    {
+        "state": [
+            5,
+            3,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 1.7770673948242925
+    },
+    {
+        "state": [
+            5,
+            3,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -45.0067536518239
+    },
+    {
+        "state": [
+            4,
+            3,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -0.223735559234087
+    },
+    {
+        "state": [
+            4,
+            3,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -0.7224001625829722
+    },
+    {
+        "state": [
+            4,
+            3,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -6.228216237830879
+    },
+    {
+        "state": [
+            3,
+            3,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -1.7768662549948375
+    },
+    {
+        "state": [
+            3,
+            3,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -5.029300527050118
+    },
+    {
+        "state": [
+            3,
+            2,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -2.6897675232937224
+    },
+    {
+        "state": [
+            3,
+            2,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -4.822216939311827
+    },
+    {
+        "state": [
+            3,
+            2,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -4.096213923395336
+    },
+    {
+        "state": [
+            3,
+            2,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -4.996748378670655
+    },
+    {
+        "state": [
+            3,
+            2,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -6.570701247958042
+    },
+    {
+        "state": [
+            3,
+            0,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -7.553778200253754
+    },
+    {
+        "state": [
+            3,
+            0,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -8.432121602996222
+    },
+    {
+        "state": [
+            0,
+            1,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -10.656692014895938
+    },
+    {
+        "state": [
+            0,
+            1,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -10.180492101950168
+    },
+    {
+        "state": [
+            0,
+            1,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -6.588819111770299
+    },
+    {
+        "state": [
+            0,
+            1,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -11.068489252684687
+    },
+    {
+        "state": [
+            0,
+            1,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -6.114741306109866
+    },
+    {
+        "state": [
+            0,
+            2,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -4.6463881169888435
+    },
+    {
+        "state": [
+            0,
+            2,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -6.301060681402216
+    },
+    {
+        "state": [
+            0,
+            2,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -13.25814983765566
+    },
+    {
+        "state": [
+            1,
+            1,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -10.932870811091675
+    },
+    {
+        "state": [
+            1,
+            1,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -28.817054616315016
+    },
+    {
+        "state": [
+            1,
+            1,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -10.528090494623623
+    },
+    {
+        "state": [
+            0,
+            3,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -5.809581876064904
+    },
+    {
+        "state": [
+            0,
+            3,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -19.828923272677024
+    },
+    {
+        "state": [
+            4,
+            1,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -6.6574827470316205
+    },
+    {
+        "state": [
+            4,
+            1,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -5.6813193616400595
+    },
+    {
+        "state": [
+            5,
+            1,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -3.5789491891625116
+    },
+    {
+        "state": [
+            5,
+            1,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -20.970626206561437
+    },
+    {
+        "state": [
+            5,
+            0,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -3.9619007763772753
+    },
+    {
+        "state": [
+            5,
+            0,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -5.470819325161203
+    },
+    {
+        "state": [
+            5,
+            0,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -17.730236497809244
+    },
+    {
+        "state": [
+            4,
+            0,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -5.54517185588114
+    },
+    {
+        "state": [
+            4,
+            0,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -1.7643328845395654
+    },
+    {
+        "state": [
+            5,
+            0,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -4.463083619483016
+    },
+    {
+        "state": [
+            5,
+            0,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -5.099531475530993
+    },
+    {
+        "state": [
+            5,
+            0,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -4.970335545410585
+    },
+    {
+        "state": [
+            5,
+            0,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -30.47533017683468
+    },
+    {
+        "state": [
+            5,
+            1,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -3.4573266426116156
+    },
+    {
+        "state": [
+            5,
+            1,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -2.99527073404195
+    },
+    {
+        "state": [
+            5,
+            1,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -18.952887630351018
+    },
+    {
+        "state": [
+            5,
+            2,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -2.668560671031989
+    },
+    {
+        "state": [
+            5,
+            2,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -2.564094933753514
+    },
+    {
+        "state": [
+            6,
+            2,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -2.4699382414264837
+    },
+    {
+        "state": [
+            6,
+            2,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -2.190376101155111
+    },
+    {
+        "state": [
+            6,
+            2,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -2.383143757010041
+    },
+    {
+        "state": [
+            6,
+            2,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -9.299401055924681
+    },
+    {
+        "state": [
+            3,
+            0,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -5.547013126053544
+    },
+    {
+        "state": [
+            3,
+            0,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -6.7727075425213945
+    },
+    {
+        "state": [
+            4,
+            1,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -6.6658924181668215
+    },
+    {
+        "state": [
+            4,
+            2,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -3.76770998510987
+    },
+    {
+        "state": [
+            4,
+            2,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -3.9901145850092674
+    },
+    {
+        "state": [
+            4,
+            2,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -37.67797594843815
+    },
+    {
+        "state": [
+            4,
+            1,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -6.2923984407529865
+    },
+    {
+        "state": [
+            4,
+            1,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -6.363988467149795
+    },
+    {
+        "state": [
+            4,
+            1,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -5.949190225453918
+    },
+    {
+        "state": [
+            4,
+            1,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -5.776282557996767
+    },
+    {
+        "state": [
+            4,
+            1,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -6.91429430412424
+    },
+    {
+        "state": [
+            3,
+            1,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -7.248662459189687
+    },
+    {
+        "state": [
+            3,
+            1,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -6.398345394517585
+    },
+    {
+        "state": [
+            3,
+            1,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -6.881212031542128
+    },
+    {
+        "state": [
+            5,
+            1,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -22.729963938076473
+    },
+    {
+        "state": [
+            6,
+            1,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 0.5484787999224213
+    },
+    {
+        "state": [
+            7,
+            1,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 3.7740708451581853
+    },
+    {
+        "state": [
+            7,
+            1,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 2.0431653340604257
+    },
+    {
+        "state": [
+            7,
+            1,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -3.360370672223122
+    },
+    {
+        "state": [
+            7,
+            0,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 0.8781977475327591
+    },
+    {
+        "state": [
+            7,
+            0,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 2.769629857618435
+    },
+    {
+        "state": [
+            7,
+            0,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 2.7917620619354864
+    },
+    {
+        "state": [
+            7,
+            0,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 1.191382678387479
+    },
+    {
+        "state": [
+            7,
+            0,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 2.1344918926949368
+    },
+    {
+        "state": [
+            7,
+            0,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 3.9502024768573927
+    },
+    {
+        "state": [
+            7,
+            0,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 2.7626940212786515
+    },
+    {
+        "state": [
+            7,
+            0,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 4.330005965268889
+    },
+    {
+        "state": [
+            7,
+            0,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 5.2901717853836345
+    },
+    {
+        "state": [
+            7,
+            1,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 1.5019784497491777
+    },
+    {
+        "state": [
+            7,
+            1,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 5.319621938428427
+    },
+    {
+        "state": [
+            7,
+            1,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 2.617543082333386
+    },
+    {
+        "state": [
+            7,
+            1,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 4.516057474412928
+    },
+    {
+        "state": [
+            7,
+            1,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 2.8928378305216924
+    },
+    {
+        "state": [
+            7,
+            1,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -26.43762707926987
+    },
+    {
+        "state": [
+            7,
+            2,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 2.7701096276865482
+    },
+    {
+        "state": [
+            7,
+            2,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 2.6831369727353365
+    },
+    {
+        "state": [
+            7,
+            2,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 1.791903393379061
+    },
+    {
+        "state": [
+            7,
+            2,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 4.273597952869011
+    },
+    {
+        "state": [
+            7,
+            2,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 4.967700517619177
+    },
+    {
+        "state": [
+            7,
+            2,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 5.140347538494627
+    },
+    {
+        "state": [
+            7,
+            2,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 3.485733524126762
+    },
+    {
+        "state": [
+            7,
+            2,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 4.875694333854872
+    },
+    {
+        "state": [
+            7,
+            2,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 5.110974153076028
+    },
+    {
+        "state": [
+            7,
+            2,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -10.190852415251866
+    },
+    {
+        "state": [
+            7,
+            3,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 11.924198571542934
+    },
+    {
+        "state": [
+            7,
+            3,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 10.187844726769626
+    },
+    {
+        "state": [
+            7,
+            3,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 13.983833851775753
+    },
+    {
+        "state": [
+            7,
+            3,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 41.044356580386534
+    },
+    {
+        "state": [
+            7,
+            4,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 12.950816281781677
+    },
+    {
+        "state": [
+            7,
+            4,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -7.975254537900989
+    },
+    {
+        "state": [
+            6,
+            4,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 6.090850637346479
+    },
+    {
+        "state": [
+            5,
+            4,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -21.524999017308676
+    },
+    {
+        "state": [
+            4,
+            4,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 10.309883712866252
+    },
+    {
+        "state": [
+            3,
+            4,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -10.532733466960794
+    },
+    {
+        "state": [
+            2,
+            4,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -4.290171566874156
+    },
+    {
+        "state": [
+            2,
+            1,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -37.99619857843254
+    },
+    {
+        "state": [
+            2,
+            1,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -7.706957303119438
+    },
+    {
+        "state": [
+            3,
+            0,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -6.168396384306362
+    },
+    {
+        "state": [
+            4,
+            2,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -3.5825949730787254
+    },
+    {
+        "state": [
+            4,
+            2,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -51.907941213381584
+    },
+    {
+        "state": [
+            3,
+            2,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -2.084881099565053
+    },
+    {
+        "state": [
+            3,
+            2,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -3.118852498853386
+    },
+    {
+        "state": [
+            3,
+            2,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 3.321379888071008
+    },
+    {
+        "state": [
+            3,
+            2,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -3.476506125129352
+    },
+    {
+        "state": [
+            3,
+            2,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 5.952721005585501
+    },
+    {
+        "state": [
+            0,
+            2,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -6.121731019268244
+    },
+    {
+        "state": [
+            2,
+            0,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -9.4071985841946
+    },
+    {
+        "state": [
+            2,
+            0,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -10.622309313486635
+    },
+    {
+        "state": [
+            3,
+            1,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -4.102316174130655
+    },
+    {
+        "state": [
+            3,
+            1,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -0.5970231374944763
+    },
+    {
+        "state": [
+            4,
+            2,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -4.152670649880337
+    },
+    {
+        "state": [
+            4,
+            1,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -6.423006460354825
+    },
+    {
+        "state": [
+            4,
+            0,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -68.97416554863378
+    },
+    {
+        "state": [
+            3,
+            0,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -8.388376562835226
+    },
+    {
+        "state": [
+            4,
+            0,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -3.662784937680758
+    },
+    {
+        "state": [
+            5,
+            0,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -1.8724703205102426
+    },
+    {
+        "state": [
+            6,
+            0,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -2.9449024138419713
+    },
+    {
+        "state": [
+            6,
+            0,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -2.682810673676225
+    },
+    {
+        "state": [
+            6,
+            0,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -3.9323565733036565
+    },
+    {
+        "state": [
+            6,
+            0,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -33.45509026308098
+    },
+    {
+        "state": [
+            4,
+            2,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -3.4180463934234226
+    },
+    {
+        "state": [
+            4,
+            2,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -3.2495885109570732
+    },
+    {
+        "state": [
+            6,
+            1,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -1.9493069886055474
+    },
+    {
+        "state": [
+            7,
+            2,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -0.4413925237719945
+    },
+    {
+        "state": [
+            6,
+            2,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -17.545012591702903
+    },
+    {
+        "state": [
+            5,
+            2,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -2.381170119141888
+    },
+    {
+        "state": [
+            5,
+            2,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -1.599208391188857
+    },
+    {
+        "state": [
+            5,
+            2,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 0.7190924416694837
+    },
+    {
+        "state": [
+            5,
+            2,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -1.613232857591839
+    },
+    {
+        "state": [
+            5,
+            2,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -4.647288829029028
+    },
+    {
+        "state": [
+            4,
+            2,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -3.772651572977034
+    },
+    {
+        "state": [
+            4,
+            2,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -8.980396831088957
+    },
+    {
+        "state": [
+            4,
+            3,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -1.0577220014958717
+    },
+    {
+        "state": [
+            4,
+            3,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -6.6697075638974095
+    },
+    {
+        "state": [
+            5,
+            3,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 8.436076071570405
+    },
+    {
+        "state": [
+            5,
+            3,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 18.956036863794687
+    },
+    {
+        "state": [
+            4,
+            0,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -5.578612872729879
+    },
+    {
+        "state": [
+            6,
+            0,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -2.7074213115183277
+    },
+    {
+        "state": [
+            6,
+            0,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -2.9639560786390113
+    },
+    {
+        "state": [
+            6,
+            0,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -3.286807238152746
+    },
+    {
+        "state": [
+            6,
+            0,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -2.777478786360555
+    },
+    {
+        "state": [
+            6,
+            1,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -4.757325829673457
+    },
+    {
+        "state": [
+            6,
+            2,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -1.1004461558242427
+    },
+    {
+        "state": [
+            6,
+            3,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 0.9825685680045032
+    },
+    {
+        "state": [
+            6,
+            3,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 1.8815911143680069
+    },
+    {
+        "state": [
+            4,
+            3,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -0.36122266631145217
+    },
+    {
+        "state": [
+            4,
+            3,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -0.6194996329477933
+    },
+    {
+        "state": [
+            3,
+            3,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -17.359440796289853
+    },
+    {
+        "state": [
+            3,
+            4,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 24.554148723626657
+    },
+    {
+        "state": [
+            3,
+            5,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 25.14967266080749
+    },
+    {
+        "state": [
+            3,
+            6,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 20.08848964981044
+    },
+    {
+        "state": [
+            3,
+            6,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 18.158226308665974
+    },
+    {
+        "state": [
+            4,
+            6,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 8.995449525356912
+    },
+    {
+        "state": [
+            4,
+            6,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -28.883005222330677
+    },
+    {
+        "state": [
+            4,
+            5,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 8.110585994738544
+    },
+    {
+        "state": [
+            4,
+            5,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 3.74846641567067
+    },
+    {
+        "state": [
+            4,
+            5,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 15.462734296002633
+    },
+    {
+        "state": [
+            4,
+            6,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 10.540122311348545
+    },
+    {
+        "state": [
+            4,
+            6,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 7.651041531451586
+    },
+    {
+        "state": [
+            4,
+            6,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 32.608364214522766
+    },
+    {
+        "state": [
+            5,
+            6,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 16.490752188616653
+    },
+    {
+        "state": [
+            5,
+            6,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 3.241494351639621
+    },
+    {
+        "state": [
+            5,
+            5,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 3.618575958441293
+    },
+    {
+        "state": [
+            5,
+            5,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 2.1260548127667467
+    },
+    {
+        "state": [
+            4,
+            5,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -20.139011512584144
+    },
+    {
+        "state": [
+            3,
+            5,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 2.161726156047217
+    },
+    {
+        "state": [
+            2,
+            5,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 3.174829017739415
+    },
+    {
+        "state": [
+            2,
+            5,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -1.3145893501048032
+    },
+    {
+        "state": [
+            2,
+            4,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -2.2524230185765477
+    },
+    {
+        "state": [
+            2,
+            4,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -1.3921548231946224
+    },
+    {
+        "state": [
+            2,
+            4,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 1.5100195847051565
+    },
+    {
+        "state": [
+            2,
+            5,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 4.230085982786185
+    },
+    {
+        "state": [
+            2,
+            5,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 3.3921143867620103
+    },
+    {
+        "state": [
+            2,
+            5,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 10.25651474668545
+    },
+    {
+        "state": [
+            2,
+            5,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -2.152331786669257
+    },
+    {
+        "state": [
+            0,
+            5,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -4.423325428241601
+    },
+    {
+        "state": [
+            0,
+            4,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -1.700935677684998
+    },
+    {
+        "state": [
+            0,
+            4,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -1.7169194769928746
+    },
+    {
+        "state": [
+            0,
+            4,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -3.7416051782541464
+    },
+    {
+        "state": [
+            0,
+            4,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -6.713319606852682
+    },
+    {
+        "state": [
+            0,
+            4,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 0.6675290428586687
+    },
+    {
+        "state": [
+            0,
+            4,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 0.47591169604539635
+    },
+    {
+        "state": [
+            0,
+            4,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -17.576951616916844
+    },
+    {
+        "state": [
+            1,
+            4,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -4.846686692647784
+    },
+    {
+        "state": [
+            1,
+            4,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -8.393600103149053
+    },
+    {
+        "state": [
+            1,
+            4,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 0.9282065094186294
+    },
+    {
+        "state": [
+            1,
+            5,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 4.14230866139831
+    },
+    {
+        "state": [
+            1,
+            5,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 1.35736036191997
+    },
+    {
+        "state": [
+            1,
+            5,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -1.9869870957927411
+    },
+    {
+        "state": [
+            1,
+            5,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 3.046980117099436
+    },
+    {
+        "state": [
+            1,
+            5,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -26.90371091971688
+    },
+    {
+        "state": [
+            1,
+            6,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 0.43027215227981097
+    },
+    {
+        "state": [
+            1,
+            7,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 12.895652160499642
+    },
+    {
+        "state": [
+            1,
+            7,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 13.682000920802974
+    },
+    {
+        "state": [
+            2,
+            7,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 29.213906370922835
+    },
+    {
+        "state": [
+            2,
+            7,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 42.16063836718743
+    },
+    {
+        "state": [
+            2,
+            7,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 33.33315752468293
+    },
+    {
+        "state": [
+            2,
+            7,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 34.478473368743145
+    },
+    {
+        "state": [
+            2,
+            7,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 40.83441947154751
+    },
+    {
+        "state": [
+            2,
+            7,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 38.12951201906901
+    },
+    {
+        "state": [
+            2,
+            7,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 0.14245439162787799
+    },
+    {
+        "state": [
+            1,
+            7,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 12.564146840255452
+    },
+    {
+        "state": [
+            1,
+            7,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 11.989480162233003
+    },
+    {
+        "state": [
+            1,
+            7,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 11.449262668071862
+    },
+    {
+        "state": [
+            1,
+            7,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 8.649860292336658
+    },
+    {
+        "state": [
+            1,
+            7,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -27.397623855577287
+    },
+    {
+        "state": [
+            1,
+            2,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -39.353383470445344
+    },
+    {
+        "state": [
+            4,
+            2,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -3.5471935189471804
+    },
+    {
+        "state": [
+            5,
+            2,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -2.546883314542832
+    },
+    {
+        "state": [
+            5,
+            2,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -17.98694976165697
+    },
+    {
+        "state": [
+            5,
+            0,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -2.7099004003906852
+    },
+    {
+        "state": [
+            5,
+            0,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -5.2183541374551865
+    },
+    {
+        "state": [
+            5,
+            0,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -3.604474308520394
+    },
+    {
+        "state": [
+            5,
+            0,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -4.748640840910165
+    },
+    {
+        "state": [
+            6,
+            0,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -3.739877058945753
+    },
+    {
+        "state": [
+            6,
+            0,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -3.35254629588007
+    },
+    {
+        "state": [
+            6,
+            0,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -2.67943558690956
+    },
+    {
+        "state": [
+            6,
+            0,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -19.084755538816413
+    },
+    {
+        "state": [
+            7,
+            0,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 1.525056630434877
+    },
+    {
+        "state": [
+            7,
+            0,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -42.59739881255382
+    },
+    {
+        "state": [
+            7,
+            1,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -37.219239601706
+    },
+    {
+        "state": [
+            2,
+            3,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -5.575159105746924
+    },
+    {
+        "state": [
+            2,
+            3,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -5.0082629009520545
+    },
+    {
+        "state": [
+            2,
+            4,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -1.8492595240536163
+    },
+    {
+        "state": [
+            2,
+            4,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 3.206617065670189
+    },
+    {
+        "state": [
+            2,
+            4,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 0.8745775541243535
+    },
+    {
+        "state": [
+            2,
+            4,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 6.1805033066642086
+    },
+    {
+        "state": [
+            1,
+            4,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -4.91332118882233
+    },
+    {
+        "state": [
+            1,
+            4,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -2.0445709542860127
+    },
+    {
+        "state": [
+            1,
+            4,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -3.816456668561723
+    },
+    {
+        "state": [
+            3,
+            4,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 20.238950887401558
+    },
+    {
+        "state": [
+            3,
+            4,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 12.135732550394922
+    },
+    {
+        "state": [
+            3,
+            4,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 5.193929788276634
+    },
+    {
+        "state": [
+            3,
+            4,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 12.10460778782373
+    },
+    {
+        "state": [
+            3,
+            4,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 6.741671677392461
+    },
+    {
+        "state": [
+            4,
+            4,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -0.09866931864772896
+    },
+    {
+        "state": [
+            4,
+            4,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -14.845524143117029
+    },
+    {
+        "state": [
+            4,
+            3,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -2.798062640187331
+    },
+    {
+        "state": [
+            6,
+            1,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -2.407306048996533
+    },
+    {
+        "state": [
+            6,
+            1,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -2.555214718371237
+    },
+    {
+        "state": [
+            6,
+            1,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -2.6415599077888854
+    },
+    {
+        "state": [
+            6,
+            1,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -1.6807544503130352
+    },
+    {
+        "state": [
+            6,
+            3,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 1.2027807413419633
+    },
+    {
+        "state": [
+            6,
+            3,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 1.0286846469617532
+    },
+    {
+        "state": [
+            6,
+            3,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 1.118792477394053
+    },
+    {
+        "state": [
+            6,
+            3,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 6.498703816270467
+    },
+    {
+        "state": [
+            6,
+            4,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 3.9025406434507106
+    },
+    {
+        "state": [
+            6,
+            5,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 19.18453419693748
+    },
+    {
+        "state": [
+            6,
+            6,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 18.751845359320452
+    },
+    {
+        "state": [
+            6,
+            6,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 39.90950022619735
+    },
+    {
+        "state": [
+            6,
+            6,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 64.35427102611037
+    },
+    {
+        "state": [
+            6,
+            7,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 39.83694169815136
+    },
+    {
+        "state": [
+            4,
+            6,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 17.61890642911853
+    },
+    {
+        "state": [
+            3,
+            2,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -25.931828236323334
+    },
+    {
+        "state": [
+            2,
+            2,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -6.293398488611464
+    },
+    {
+        "state": [
+            2,
+            2,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -6.661582755650038
+    },
+    {
+        "state": [
+            2,
+            2,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -15.905674225274295
+    },
+    {
+        "state": [
+            0,
+            5,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -0.03933167391215342
+    },
+    {
+        "state": [
+            0,
+            5,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 2.312839589524009
+    },
+    {
+        "state": [
+            2,
+            5,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 17.999386432286837
+    },
+    {
+        "state": [
+            2,
+            6,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 19.336270821989267
+    },
+    {
+        "state": [
+            2,
+            6,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 7.80150902015064
+    },
+    {
+        "state": [
+            2,
+            6,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 15.808749359793918
+    },
+    {
+        "state": [
+            2,
+            6,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 19.921708541732652
+    },
+    {
+        "state": [
+            2,
+            6,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 9.366992815841318
+    },
+    {
+        "state": [
+            2,
+            7,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 45.73514122950741
+    },
+    {
+        "state": [
+            3,
+            7,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 45.306603685280635
+    },
+    {
+        "state": [
+            3,
+            7,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 49.54486787032137
+    },
+    {
+        "state": [
+            3,
+            7,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 42.87995617464887
+    },
+    {
+        "state": [
+            3,
+            7,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 25.83788606344264
+    },
+    {
+        "state": [
+            3,
+            7,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 44.78028704703168
+    },
+    {
+        "state": [
+            3,
+            7,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 55.888893865265814
+    },
+    {
+        "state": [
+            4,
+            7,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 55.66232890113308
+    },
+    {
+        "state": [
+            4,
+            7,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 55.16124696310787
+    },
+    {
+        "state": [
+            4,
+            7,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 70.4288575785578
+    },
+    {
+        "state": [
+            4,
+            7,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 50.62397853079449
+    },
+    {
+        "state": [
+            4,
+            7,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 44.16121298002214
+    },
+    {
+        "state": [
+            4,
+            7,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 40.79629197204516
+    },
+    {
+        "state": [
+            4,
+            7,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 52.67376801406509
+    },
+    {
+        "state": [
+            4,
+            7,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 68.58047244960463
+    },
+    {
+        "state": [
+            5,
+            7,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 54.17688646251487
+    },
+    {
+        "state": [
+            5,
+            7,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 81.91391686697438
+    },
+    {
+        "state": [
+            5,
+            7,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 72.91973690971707
+    },
+    {
+        "state": [
+            5,
+            7,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 14.89852827835849
+    },
+    {
+        "state": [
+            5,
+            5,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 10.471898204504257
+    },
+    {
+        "state": [
+            5,
+            5,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 4.11343385336856
+    },
+    {
+        "state": [
+            2,
+            3,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -35.42525144885601
+    },
+    {
+        "state": [
+            2,
+            2,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -13.443504656262121
+    },
+    {
+        "state": [
+            3,
+            0,
+            "S"
+        ],
+        "action": "move forward",
+        "value": -3.8657431052696993
+    },
+    {
+        "state": [
+            3,
+            4,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 5.552072007610894
+    },
+    {
+        "state": [
+            3,
+            4,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -3.779268058428073
+    },
+    {
+        "state": [
+            3,
+            3,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 2.5754899124230413
+    },
+    {
+        "state": [
+            3,
+            4,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 21.132622161083134
+    },
+    {
+        "state": [
+            3,
+            5,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 5.708783868120104
+    },
+    {
+        "state": [
+            3,
+            5,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 8.457887095873154
+    },
+    {
+        "state": [
+            3,
+            5,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 3.285255606283126
+    },
+    {
+        "state": [
+            3,
+            5,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 7.1385677823277165
+    },
+    {
+        "state": [
+            3,
+            6,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 24.002199366502346
+    },
+    {
+        "state": [
+            3,
+            6,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 18.280739864411792
+    },
+    {
+        "state": [
+            3,
+            6,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 19.439059554564867
+    },
+    {
+        "state": [
+            3,
+            6,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 24.607939692719707
+    },
+    {
+        "state": [
+            3,
+            6,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 13.845302947677968
+    },
+    {
+        "state": [
+            3,
+            6,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -16.120542086355233
+    },
+    {
+        "state": [
+            3,
+            5,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 18.76164668823159
+    },
+    {
+        "state": [
+            3,
+            5,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 9.812565073577538
+    },
+    {
+        "state": [
+            3,
+            5,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -10.9171409053604
+    },
+    {
+        "state": [
+            5,
+            5,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 7.239956544552653
+    },
+    {
+        "state": [
+            6,
+            5,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 6.491155030458181
+    },
+    {
+        "state": [
+            6,
+            5,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 5.220761297264091
+    },
+    {
+        "state": [
+            6,
+            4,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 9.710226147826369
+    },
+    {
+        "state": [
+            6,
+            4,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 3.0935787646627486
+    },
+    {
+        "state": [
+            6,
+            4,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 15.348207383181363
+    },
+    {
+        "state": [
+            6,
+            4,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 4.841643032469365
+    },
+    {
+        "state": [
+            6,
+            4,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 0.39422968348856297
+    },
+    {
+        "state": [
+            6,
+            3,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 0.7687550695143873
+    },
+    {
+        "state": [
+            6,
+            3,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -24.24922710273421
+    },
+    {
+        "state": [
+            1,
+            4,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -2.4043212042975863
+    },
+    {
+        "state": [
+            1,
+            4,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -1.3368122287887252
+    },
+    {
+        "state": [
+            1,
+            7,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 17.359104664616382
+    },
+    {
+        "state": [
+            1,
+            7,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 12.760992077076171
+    },
+    {
+        "state": [
+            1,
+            7,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 11.510890515135431
+    },
+    {
+        "state": [
+            1,
+            7,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 9.234425225477363
+    },
+    {
+        "state": [
+            0,
+            7,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 9.194522279187169
+    },
+    {
+        "state": [
+            0,
+            5,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -1.4087973139371928
+    },
+    {
+        "state": [
+            2,
+            2,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -6.374329743322958
+    },
+    {
+        "state": [
+            2,
+            2,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -6.371743787908816
+    },
+    {
+        "state": [
+            3,
+            1,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -6.861509467448977
+    },
+    {
+        "state": [
+            3,
+            1,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -6.787128254060067
+    },
+    {
+        "state": [
+            3,
+            1,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -6.206610071256981
+    },
+    {
+        "state": [
+            3,
+            1,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -5.650242126494835
+    },
+    {
+        "state": [
+            2,
+            3,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -5.33439736534566
+    },
+    {
+        "state": [
+            2,
+            6,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 19.876460288177135
+    },
+    {
+        "state": [
+            2,
+            6,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 12.037259412393531
+    },
+    {
+        "state": [
+            5,
+            6,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 14.651785025375146
+    },
+    {
+        "state": [
+            5,
+            6,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 2.822990149836384
+    },
+    {
+        "state": [
+            5,
+            7,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 71.78190869530457
+    },
+    {
+        "state": [
+            5,
+            6,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 28.53181045860974
+    },
+    {
+        "state": [
+            5,
+            7,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 48.314826111220114
+    },
+    {
+        "state": [
+            4,
+            7,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 25.14096033702009
+    },
+    {
+        "state": [
+            3,
+            7,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 49.295144234670836
+    },
+    {
+        "state": [
+            3,
+            7,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 41.58064894586733
+    },
+    {
+        "state": [
+            3,
+            7,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 12.406949192844422
+    },
+    {
+        "state": [
+            3,
+            6,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 23.13596570907989
+    },
+    {
+        "state": [
+            3,
+            6,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 19.15363913850215
+    },
+    {
+        "state": [
+            2,
+            6,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -0.38434790022845267
+    },
+    {
+        "state": [
+            2,
+            3,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -4.505225383338459
+    },
+    {
+        "state": [
+            3,
+            3,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -2.8603769504714975
+    },
+    {
+        "state": [
+            3,
+            3,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -1.2945049537696578
+    },
+    {
+        "state": [
+            3,
+            3,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 2.045771649749012
+    },
+    {
+        "state": [
+            6,
+            1,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -2.531464152441149
+    },
+    {
+        "state": [
+            6,
+            1,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -8.784026391414217
+    },
+    {
+        "state": [
+            5,
+            1,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -3.2637022016630834
+    },
+    {
+        "state": [
+            5,
+            1,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -3.2496763828967152
+    },
+    {
+        "state": [
+            5,
+            2,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 7.7305903185627685
+    },
+    {
+        "state": [
+            5,
+            3,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 3.7190274162805563
+    },
+    {
+        "state": [
+            5,
+            3,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 2.4630048568418474
+    },
+    {
+        "state": [
+            5,
+            3,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 6.329673165620761
+    },
+    {
+        "state": [
+            5,
+            4,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 11.943705651746388
+    },
+    {
+        "state": [
+            5,
+            4,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 16.954362756012344
+    },
+    {
+        "state": [
+            6,
+            4,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 36.10544401005696
+    },
+    {
+        "state": [
+            7,
+            4,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 21.586722580777298
+    },
+    {
+        "state": [
+            7,
+            4,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 21.733730110796678
+    },
+    {
+        "state": [
+            1,
+            4,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -30.60329311801732
+    },
+    {
+        "state": [
+            1,
+            6,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -19.267293391373414
+    },
+    {
+        "state": [
+            5,
+            3,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 3.7447181861634404
+    },
+    {
+        "state": [
+            5,
+            3,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 2.6529836925993493
+    },
+    {
+        "state": [
+            6,
+            3,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 0.6739647304731141
+    },
+    {
+        "state": [
+            6,
+            3,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 1.2350405915011788
+    },
+    {
+        "state": [
+            6,
+            3,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 0.7538773067094132
+    },
+    {
+        "state": [
+            7,
+            3,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 4.678673688220844
+    },
+    {
+        "state": [
+            7,
+            3,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 0.2749364342078001
+    },
+    {
+        "state": [
+            1,
+            6,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 7.842719804053502
+    },
+    {
+        "state": [
+            5,
+            2,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -2.2155861742322585
+    },
+    {
+        "state": [
+            6,
+            2,
+            "E"
+        ],
+        "action": "move forward",
+        "value": -25.53498984988858
+    },
+    {
+        "state": [
+            7,
+            3,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 3.8430922444720803
+    },
+    {
+        "state": [
+            7,
+            3,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 10.914738894568778
+    },
+    {
+        "state": [
+            7,
+            4,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 23.097267259647108
+    },
+    {
+        "state": [
+            7,
+            4,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 37.323218723563265
+    },
+    {
+        "state": [
+            7,
+            4,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 54.957066132177005
+    },
+    {
+        "state": [
+            7,
+            4,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 79.06368002222054
+    },
+    {
+        "state": [
+            7,
+            5,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 21.4950943838429
+    },
+    {
+        "state": [
+            7,
+            5,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 65.01453042509996
+    },
+    {
+        "state": [
+            7,
+            5,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 27.75648482210459
+    },
+    {
+        "state": [
+            7,
+            5,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 5.900887166989661
+    },
+    {
+        "state": [
+            7,
+            5,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 3.090936424574114
+    },
+    {
+        "state": [
+            7,
+            5,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 3.362337966220895
+    },
+    {
+        "state": [
+            6,
+            5,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 14.6239516565031
+    },
+    {
+        "state": [
+            6,
+            6,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 9.029120416055942
+    },
+    {
+        "state": [
+            6,
+            6,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 4.91645220585691
+    },
+    {
+        "state": [
+            6,
+            6,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 11.754990129905373
+    },
+    {
+        "state": [
+            5,
+            6,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 30.701844732939676
+    },
+    {
+        "state": [
+            5,
+            6,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 24.7216090939079
+    },
+    {
+        "state": [
+            6,
+            7,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 12.178689239014258
+    },
+    {
+        "state": [
+            6,
+            6,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 21.727728673589034
+    },
+    {
+        "state": [
+            6,
+            6,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 15.468281818239186
+    },
+    {
+        "state": [
+            6,
+            7,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 76.2932687887101
+    },
+    {
+        "state": [
+            2,
+            5,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 7.0654438937516595
+    },
+    {
+        "state": [
+            2,
+            5,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 0.6837629194624135
+    },
+    {
+        "state": [
+            6,
+            5,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 21.07445033492911
+    },
+    {
+        "state": [
+            7,
+            5,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 13.148158139699216
+    },
+    {
+        "state": [
+            7,
+            5,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 93.13860712162085
+    },
+    {
+        "state": [
+            7,
+            6,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 82.31114104271406
+    },
+    {
+        "state": [
+            7,
+            6,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 92.73869921379818
+    },
+    {
+        "state": [
+            7,
+            6,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 0.7630579205741927
+    },
+    {
+        "state": [
+            6,
+            6,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 6.805495620143057
+    },
+    {
+        "state": [
+            6,
+            5,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 9.239185542632207
+    },
+    {
+        "state": [
+            6,
+            5,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 7.861599430877638
+    },
+    {
+        "state": [
+            6,
+            5,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 4.240248977323143
+    },
+    {
+        "state": [
+            7,
+            4,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 1.4905012106881395
+    },
+    {
+        "state": [
+            7,
+            3,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 6.134479235501366
+    },
+    {
+        "state": [
+            7,
+            3,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -1.103326031158139
+    },
+    {
+        "state": [
+            6,
+            3,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -6.961580964756861
+    },
+    {
+        "state": [
+            5,
+            1,
+            "W"
+        ],
+        "action": "move forward",
+        "value": -19.734190277237023
+    },
+    {
+        "state": [
+            3,
+            6,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 25.110836520415027
+    },
+    {
+        "state": [
+            3,
+            5,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 0.3049165412759576
+    },
+    {
+        "state": [
+            3,
+            4,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 5.864894066909283
+    },
+    {
+        "state": [
+            1,
+            6,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 2.344049456267659
+    },
+    {
+        "state": [
+            1,
+            6,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 12.259565802702227
+    },
+    {
+        "state": [
+            2,
+            6,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 19.689146826312115
+    },
+    {
+        "state": [
+            3,
+            6,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 29.917824329601494
+    },
+    {
+        "state": [
+            6,
+            1,
+            "E"
+        ],
+        "action": "spin right",
+        "value": -1.8793913801588351
+    },
+    {
+        "state": [
+            6,
+            1,
+            "S"
+        ],
+        "action": "spin left",
+        "value": -1.0665545745609497
+    },
+    {
+        "state": [
+            6,
+            1,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -2.9530577013822725
+    },
+    {
+        "state": [
+            4,
+            3,
+            "E"
+        ],
+        "action": "spin left",
+        "value": -1.1327484589169083
+    },
+    {
+        "state": [
+            4,
+            3,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -0.9022955482358392
+    },
+    {
+        "state": [
+            3,
+            7,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 59.16434988411562
+    },
+    {
+        "state": [
+            5,
+            1,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -3.1634350699849154
+    },
+    {
+        "state": [
+            4,
+            4,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 0.2482630309474853
+    },
+    {
+        "state": [
+            4,
+            4,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 0.6518388449665169
+    },
+    {
+        "state": [
+            1,
+            4,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -3.7053331008696455
+    },
+    {
+        "state": [
+            2,
+            7,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 29.330988534867615
+    },
+    {
+        "state": [
+            2,
+            7,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 25.941091832941154
+    },
+    {
+        "state": [
+            2,
+            5,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 6.128503625779974
+    },
+    {
+        "state": [
+            3,
+            5,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 24.026229034190386
+    },
+    {
+        "state": [
+            3,
+            7,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 38.78384165114706
+    },
+    {
+        "state": [
+            7,
+            0,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 0.06282673277271233
+    },
+    {
+        "state": [
+            5,
+            1,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -2.812143560344071
+    },
+    {
+        "state": [
+            5,
+            1,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -3.207565304943116
+    },
+    {
+        "state": [
+            6,
+            2,
+            "S"
+        ],
+        "action": "spin right",
+        "value": -2.337704199898344
+    },
+    {
+        "state": [
+            6,
+            2,
+            "W"
+        ],
+        "action": "spin left",
+        "value": -2.259853293722458
+    },
+    {
+        "state": [
+            4,
+            4,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 1.9158907603250268
+    },
+    {
+        "state": [
+            5,
+            3,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 2.168338805017615
+    },
+    {
+        "state": [
+            5,
+            3,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -1.9577413800646428
+    },
+    {
+        "state": [
+            7,
+            1,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 4.244651586666505
+    },
+    {
+        "state": [
+            7,
+            3,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 2.721138442886957
+    },
+    {
+        "state": [
+            7,
+            4,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 33.256767568838164
+    },
+    {
+        "state": [
+            7,
+            3,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 6.745792717096954
+    },
+    {
+        "state": [
+            7,
+            5,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 10.518207592111501
+    },
+    {
+        "state": [
+            7,
+            5,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 46.98335425089407
+    },
+    {
+        "state": [
+            7,
+            6,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 82.63862560233264
+    },
+    {
+        "state": [
+            7,
+            6,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 92.41901548774327
+    },
+    {
+        "state": [
+            6,
+            2,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -1.9867389332519858
+    },
+    {
+        "state": [
+            6,
+            2,
+            "N"
+        ],
+        "action": "spin left",
+        "value": -2.1912386104802977
+    },
+    {
+        "state": [
+            6,
+            2,
+            "N"
+        ],
+        "action": "spin right",
+        "value": -2.092331369323083
+    },
+    {
+        "state": [
+            7,
+            2,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -3.4863663627536474
+    },
+    {
+        "state": [
+            1,
+            5,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 0.23289026012410002
+    },
+    {
+        "state": [
+            1,
+            5,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 6.820236677557294
+    },
+    {
+        "state": [
+            2,
+            5,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 3.8220199121766747
+    },
+    {
+        "state": [
+            4,
+            4,
+            "W"
+        ],
+        "action": "spin right",
+        "value": -0.3180689010899317
+    },
+    {
+        "state": [
+            4,
+            4,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 0.49961273800952805
+    },
+    {
+        "state": [
+            6,
+            4,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 2.333249126302073
+    },
+    {
+        "state": [
+            7,
+            4,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 28.741163849591405
+    },
+    {
+        "state": [
+            2,
+            7,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 2.124826987239263
+    },
+    {
+        "state": [
+            4,
+            5,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 1.8843322864045855
+    },
+    {
+        "state": [
+            4,
+            5,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 5.036831355050329
+    },
+    {
+        "state": [
+            4,
+            6,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 8.355563749887322
+    },
+    {
+        "state": [
+            3,
+            5,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 18.826744086589393
+    },
+    {
+        "state": [
+            4,
+            5,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 0.16168798029225673
+    },
+    {
+        "state": [
+            5,
+            4,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 4.044466492457193
+    },
+    {
+        "state": [
+            6,
+            5,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 10.432479543761815
+    },
+    {
+        "state": [
+            6,
+            5,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 14.18082301969965
+    },
+    {
+        "state": [
+            5,
+            5,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 25.65943886465665
+    },
+    {
+        "state": [
+            5,
+            6,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 9.04858072599289
+    },
+    {
+        "state": [
+            4,
+            6,
+            "W"
+        ],
+        "action": "move forward",
+        "value": 20.953587322242186
+    },
+    {
+        "state": [
+            4,
+            6,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 8.049129470705836
+    },
+    {
+        "state": [
+            6,
+            4,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 5.260304077285497
+    },
+    {
+        "state": [
+            5,
+            5,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 9.526369816950423
+    },
+    {
+        "state": [
+            6,
+            5,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 8.219256238146414
+    },
+    {
+        "state": [
+            6,
+            5,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 8.00072737762142
+    },
+    {
+        "state": [
+            7,
+            5,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 3.050116062550703
+    },
+    {
+        "state": [
+            2,
+            5,
+            "E"
+        ],
+        "action": "spin right",
+        "value": 11.015693750196526
+    },
+    {
+        "state": [
+            5,
+            6,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 27.46800341124488
+    },
+    {
+        "state": [
+            6,
+            6,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 18.000310409443394
+    },
+    {
+        "state": [
+            6,
+            6,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 42.6522709608295
+    },
+    {
+        "state": [
+            7,
+            6,
+            "E"
+        ],
+        "action": "move forward",
+        "value": 60.22541281335043
+    },
+    {
+        "state": [
+            7,
+            6,
+            "E"
+        ],
+        "action": "spin left",
+        "value": 32.64211695973713
+    },
+    {
+        "state": [
+            7,
+            6,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 57.92254069468164
+    },
+    {
+        "state": [
+            6,
+            4,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 2.3365094891070584
+    },
+    {
+        "state": [
+            5,
+            4,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 7.5783447570995115
+    },
+    {
+        "state": [
+            6,
+            4,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 2.2795732483217126
+    },
+    {
+        "state": [
+            5,
+            5,
+            "W"
+        ],
+        "action": "spin left",
+        "value": 22.22935864795922
+    },
+    {
+        "state": [
+            7,
+            6,
+            "N"
+        ],
+        "action": "spin left",
+        "value": 51.6556462060519
+    },
+    {
+        "state": [
+            7,
+            6,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 29.83739897634986
+    },
+    {
+        "state": [
+            7,
+            6,
+            "N"
+        ],
+        "action": "move forward",
+        "value": 8.016059218456178
+    },
+    {
+        "state": [
+            7,
+            5,
+            "N"
+        ],
+        "action": "move forward",
+        "value": -2.0395146511199562
+    },
+    {
+        "state": [
+            5,
+            5,
+            "S"
+        ],
+        "action": "spin right",
+        "value": 10.808043442704188
+    },
+    {
+        "state": [
+            6,
+            6,
+            "S"
+        ],
+        "action": "spin left",
+        "value": 7.213933269690526
+    },
+    {
+        "state": [
+            7,
+            6,
+            "S"
+        ],
+        "action": "move forward",
+        "value": 98.68507771590498
+    },
+    {
+        "state": [
+            7,
+            1,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 0.06612910362578883
+    },
+    {
+        "state": [
+            5,
+            3,
+            "N"
+        ],
+        "action": "spin right",
+        "value": 4.7315117048538085
+    },
+    {
+        "state": [
+            7,
+            4,
+            "W"
+        ],
+        "action": "spin right",
+        "value": 13.553712850500814
+    }
+]
