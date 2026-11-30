@@ -184,6 +184,8 @@ class Gridworld:
                             and test_pos not in other_obstacles
                         ):
                             new_obstacles[pos] = test_pos
+                            break
+                self.obstacles = new_obstacles
 
         # Si aún no existen los obstáculos
         else:
@@ -272,7 +274,7 @@ class Gridworld:
                 f"Got: {action}."
             )
 
-        current_orientation_index = self.__class__.index(
+        current_orientation_index = self.__class__.ORIENTATIONS.index(
             self.agent_orientation
         )
 
@@ -324,7 +326,9 @@ class Gridworld:
             )
 
         # Mover los obstáculos tras movimiento del agente
-        self._place_obstacles()
+        # (a menos de que se encuentre en un nodo terminal)
+        if self.get_possible_agent_actions() is not None:
+            self._place_obstacles()
 
         return new_state, reward
 

@@ -275,6 +275,7 @@ class BasicAgent:
             self,
             episodes: int,
             episode_rewards: list[int],
+            episode_steps: list[int],
             goal_achievements: list[bool],
             env_board_size: tuple[int, int],
             env_start_pos: tuple[int, int],
@@ -349,6 +350,7 @@ class BasicAgent:
             "run": {
                 "episodes": episodes,
                 "episode_rewards": episode_rewards,
+                "episode_steps": episode_steps,
                 "goal_achievements": goal_achievements
             }
         }
@@ -361,7 +363,7 @@ class BasicAgent:
             episodes:int = 1000,
             save_run: bool = True,
             load_saved_run: bool | str = False
-    ) -> dict[tuple[tuple[int, int, str], str], int]:
+    ) -> None:
         """
         Ejecuta el algoritmo de Q-learning en un ambiente dado y por
         una cantidad dada de episodios, que se ejecutan hasta que se
@@ -381,7 +383,9 @@ class BasicAgent:
             en la inicialización de la clase.
         load_saved_run: bool | str
             En caso de ser False, el atributo de la qtable comienza desde ceros.
-            También se puede proveer una ruta con el nombre de un archivo a cargar.
+            También se puede proveer el nombre de una corrida pasada (e.g., run_01),
+            para que el entrenamiento comience desde los valores guardados en dicha
+            iteración.
 
         Returns
         -------
@@ -390,14 +394,16 @@ class BasicAgent:
         """
         # Cargar resultados previos
         if isinstance(load_saved_run, str) and len(load_saved_run) > 0:
+            path = f"{self.training_cache_dir}{load_saved_run}/qtable.json"
             cache = self._normalize_export_qtable(
-                qtable=load_json(load_saved_run),
+                qtable=load_json(path),
                 direction="import"
             )
             self.qtable = cache
 
         # Ejecutar entrenamiento
         total_rewards = []
+        total_steps = []
         goal_achievements = []
         for episode in range(episodes):
             env.reset_env()
@@ -410,7 +416,10 @@ class BasicAgent:
             )
             # Ejecución del agente hasta llegar a un nodo terminal
             episode_rewards = 0
+            episode_steps = 0
             while True:
+                print(f"Episode: {episode}, State: {state}, action: {action}")
+                print(f"Obstacles: {env.obstacles}")
                 # Obtener reward, next state, next action
                 next_state, reward = env.register_agent_action(action)
                 possible_actions = env.get_possible_agent_actions()
@@ -429,6 +438,7 @@ class BasicAgent:
                 )
                 state, action = next_state, next_action
                 episode_rewards += reward
+                episode_steps += 1
 
                 # Si se llegó a un nodo terminal
                 if possible_actions is None:
@@ -436,6 +446,7 @@ class BasicAgent:
 
             total_rewards.append(episode_rewards)
             goal_achievements.append(env.goal_achieved())
+            total_steps.append(episode_steps)
 
             # Aplicar epsilon decay cada n episodios
             if (
@@ -449,6 +460,7 @@ class BasicAgent:
                 episodes=episodes,
                 episode_rewards=total_rewards,
                 goal_achievements=goal_achievements,
+                episode_steps=total_steps,
                 env_board_size=env.board_size,
                 env_start_pos=env.start_pos,
                 env_end_pos=env.end_pos,
@@ -456,4 +468,3 @@ class BasicAgent:
                 env_obstacle_movement=env.obstacle_movement
             )
 
-        return self.qtable
