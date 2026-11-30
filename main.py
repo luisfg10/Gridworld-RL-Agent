@@ -11,7 +11,8 @@ if __name__ == "__main__":
         alpha=AppConfig.AGENT_ALPHA,
         use_epsilon_decay=AppConfig.AGENT_USE_EPSILON_DECAY,
         epsilon_decay_n=AppConfig.AGENT_EPSILON_DECAY_N,
-        epsilon_decay_factor=AppConfig.AGENT_EPSILON_DECAY_FACTOR
+        epsilon_decay_factor=AppConfig.AGENT_EPSILON_DECAY_FACTOR,
+        state_action_unseen_value=AppConfig.AGENT_STATE_ACTION_UNSEEN_VALUE
     )
     agent.run(
         env=env,

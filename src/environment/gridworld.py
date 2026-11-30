@@ -1,5 +1,7 @@
 import random
 
+from loguru import logger
+
 
 class Gridworld:
     """
@@ -17,9 +19,9 @@ class Gridworld:
     }
     ORIENTATIONS: list[str] = ["N", "E", "S", "W"]
     ORIENTATION_MOVEMENT_MAPPINGS: dict[str, tuple[int, int]] = {
-        "N": (0, 1),
+        "N": (0, -1),
         "E": (1, 0),
-        "S": (0, -1),
+        "S": (0, 1),
         "W": (-1, 0)
     }
 
@@ -117,6 +119,8 @@ class Gridworld:
         self.obstacle_movement = obstacle_movement
 
         self._place_obstacles()
+
+        logger.debug("Gridworld class intialized.")
 
     def _place_obstacles(self) -> None:
         """

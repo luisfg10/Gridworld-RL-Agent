@@ -1,6 +1,8 @@
 import random
 from pathlib import Path
 
+from loguru import logger
+
 from config import AppConfig
 from src.agents.schemas import (
     BasicAgentQTableCache,
@@ -26,6 +28,7 @@ class BasicAgent:
             use_epsilon_decay: bool = True,
             epsilon_decay_n: int = 100,
             epsilon_decay_factor: float = 0.1,
+            state_action_unseen_value: int = 10,
             training_cache_dir: str = AppConfig.AGENT_TRAINING_CACHE
     ) -> None:
         """
@@ -62,6 +65,10 @@ class BasicAgent:
         epsilon_decay_factor: float
             Si use_epsilon_decay=True, el factor por el cual se multiplica epsilon para
             reducirlo. Debe estar entre 0 y 1, no incluyente.
+        state_action_unseen_value: int
+            El valor inicial de una pareja (estado, acción) aún no vista por el agente
+            (no presente en qtable). Valores altos de esta variable pueden fomentar la
+            exploración temprana del agente.
         training_cache_dir: str
             Ubicación dentro del proyecto para guardar / cargar resultados de
             entrenamientos presentes / futuros.
@@ -118,6 +125,7 @@ class BasicAgent:
         self.gamma = gamma
         self.alpha = alpha
         self.use_epsilon_decay = use_epsilon_decay
+        self.state_action_unseen_value = state_action_unseen_value
         self.epsilon_decay_n = (
             epsilon_decay_n
             if use_epsilon_decay is True
@@ -133,13 +141,13 @@ class BasicAgent:
         # Guardar la q-table, inicialmente de forma vacía
         self.qtable: dict[tuple[tuple[int, int, str], str], int] = {}
 
+        logger.debug("BasicAgent class initialized.")
+
 
     def get_state_action_value(
             self,
             state: tuple[int, int, str],
-            action: str,
-            *,
-            default_value: int = 10
+            action: str
     ) -> int:
         """
         Obtiene el valor de self.qtable asociado con tomar la acción a en
@@ -150,7 +158,7 @@ class BasicAgent:
         """
         if action is None:  # Si ya no hay acciones disponibles
             return 0
-        return self.qtable.get((state, action), default_value)
+        return self.qtable.get((state, action), self.state_action_unseen_value)
 
     def select_action(
             self,
@@ -356,6 +364,10 @@ class BasicAgent:
         }
         export_json(results, str(run_dir / "results.json"))
 
+        logger.success(
+            f"Agent run saved successfully to {run_dir}."
+        )
+
     def run(
             self,
             *,
@@ -392,8 +404,10 @@ class BasicAgent:
         dict[tuple[tuple[int, int, str], str], int]
             self.qtable
         """
+        logger.debug(f"Running agent training for {episodes} episodes...")
         # Cargar resultados previos
         if isinstance(load_saved_run, str) and len(load_saved_run) > 0:
+            logger.debug(f"Loading saved run : {load_saved_run}...")
             path = f"{self.training_cache_dir}{load_saved_run}/qtable.json"
             cache = self._normalize_export_qtable(
                 qtable=load_json(path),
@@ -418,8 +432,6 @@ class BasicAgent:
             episode_rewards = 0
             episode_steps = 0
             while True:
-                print(f"Episode: {episode}, State: {state}, action: {action}")
-                print(f"Obstacles: {env.obstacles}")
                 # Obtener reward, next state, next action
                 next_state, reward = env.register_agent_action(action)
                 possible_actions = env.get_possible_agent_actions()
@@ -467,4 +479,3 @@ class BasicAgent:
                 env_n_obstacles=env.n_obstacles,
                 env_obstacle_movement=env.obstacle_movement
             )
-

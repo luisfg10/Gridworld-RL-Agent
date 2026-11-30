@@ -31,6 +31,9 @@ class AppConfig:
     AGENT_EPSILON_DECAY_FACTOR: float = float(
         os.getenv("AGENT_EPSILON_DECAY_FACTOR", "").strip() or 0.1
     )
+    AGENT_STATE_ACTION_UNSEEN_VALUE: int = int(
+        os.getenv("AGENT_STATE_ACTION_UNSEEN_VALUE", "").strip() or 5
+    )
 
     # Run
     N_EPISODES: int = int(os.getenv("N_EPISODES", "").strip() or 10)
