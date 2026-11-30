@@ -267,7 +267,7 @@ class BasicAgent:
             entries = BasicAgentQTableCache.model_validate(qtable).root
             imported_qtable = {}
             for entry in entries:
-                key = (entry["state"], entry["action"])
+                key = (entry.state, entry.action)
                 if key in imported_qtable:
                     raise ValueError(
                         f"Duplicate qtable entry for state/action: {key}."
@@ -409,7 +409,7 @@ class BasicAgent:
         if isinstance(load_saved_run, str) and len(load_saved_run) > 0:
             logger.debug(f"Loading saved run : {load_saved_run}...")
             path = f"{self.training_cache_dir}{load_saved_run}/qtable.json"
-            cache = self._normalize_export_qtable(
+            cache = self._normalize_qtable(
                 qtable=load_json(path),
                 direction="import"
             )
